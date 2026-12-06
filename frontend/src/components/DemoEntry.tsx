@@ -34,14 +34,9 @@ export default function DemoEntry({ onStarted }: { onStarted: () => Promise<void
   return (
     <section className="demo-entry" aria-labelledby="demo-entry-heading">
       <span className="eyebrow">Take M2O for a spin</span>
-      <h2 id="demo-entry-heading">Your own little outcome studio.</h2>
-      <p>
-        Explore Engineering, People Operations and Finance with approved synthetic examples. Each visitor gets
-        separate temporary workspaces.
-      </p>
-      <p className="muted">
-        Real transcript uploads and external sends are disabled in the demo. Private use requires an
-        invitation.
+      
+    <p className="muted">
+        Private use requires an invitation.
       </p>
       <ErrorNotice error={error} />
       {!catalog ? (

@@ -426,15 +426,11 @@ function Login({
           connected to its source.
         </p>
         <div className="pill-row">
-          <span>Engineering</span>
-          <span>People operations</span>
-          <span>Finance</span>
         </div>
       </section>
       <section className="panel login-form">
         <DemoEntry onStarted={onLogin} />
         <h2>Sign in to your workspace</h2>
-        <p>Use your invited private account, or the account created during local setup.</p>
         <form onSubmit={submit}>
           <fieldset disabled={busy}>
             <legend className="sr-only">Sign-in credentials</legend>
@@ -467,9 +463,6 @@ function Login({
             {notice}
           </p>
         )}
-        <p className="muted">
-          Invited accounts sign in here. If you need help returning, recovery is operator assisted.
-        </p>
         <div className="login-footer">
           <a href="/recover">Recover account access</a>
           <button aria-pressed={calm} disabled={reduced} onClick={onToggleMotion}>
