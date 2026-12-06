@@ -3,7 +3,7 @@ import { enterDemo, extractFixture, settle } from "./support";
 
 // Screenshot comparison for the main visitor screens. Baselines are Linux renders
 // (see docs/LOCAL_DEVELOPMENT.md); update them only through `npm run test:visual:update`.
-const desktop = { viewport: { width: 1280, height: 720 } };
+const desktop = { viewport: { width: 1280, height: 962 } };
 // A phone-class context, so touch and coarse-pointer styles apply, not just a narrow window.
 const mobile = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true };
 const variants = [
