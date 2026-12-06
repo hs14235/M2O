@@ -34,10 +34,8 @@ export default function DemoEntry({ onStarted }: { onStarted: () => Promise<void
   return (
     <section className="demo-entry" aria-labelledby="demo-entry-heading">
       <span className="eyebrow">Take M2O for a spin</span>
-      
-    <p className="muted">
-        Private use requires an invitation.
-      </p>
+
+      <p className="muted">Private use requires an invitation.</p>
       <ErrorNotice error={error} />
       {!catalog ? (
         error ? (

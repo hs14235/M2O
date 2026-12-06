@@ -425,8 +425,7 @@ function Login({
           Capture actions, decisions, blockers and risks. Confirm the people involved. Keep every outcome
           connected to its source.
         </p>
-        <div className="pill-row">
-        </div>
+        <div className="pill-row"></div>
       </section>
       <section className="panel login-form">
         <DemoEntry onStarted={onLogin} />
