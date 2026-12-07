@@ -32,7 +32,7 @@ export default function DemoEntry({ onStarted }: { onStarted: () => Promise<void
     }
   }
   return (
-    <section className="demo-entry" aria-labelledby="demo-entry-heading">
+    <section className="demo-entry" aria-label="Try the M2O demo">
       <span className="eyebrow">Take M2O for a spin</span>
 
       <p className="muted">Private use requires an invitation.</p>

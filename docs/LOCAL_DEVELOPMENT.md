@@ -99,7 +99,7 @@ For the existing authenticated browser suite, prepare the generated synthetic ac
 
 ### Visual regression
 
-`frontend/e2e/visual.spec.ts` compares the main visitor screens (landing, demo home, People, Review, Settings → Motion & layout) and the open command menu against baseline images, in light and dark, at 1280×720 and 390×844. Fonts render differently on each operating system, so the screenshots are taken inside the official Playwright Linux image, the same one CI uses.
+`frontend/e2e/visual.spec.ts` compares the main visitor screens (landing, demo home, People, Review, Settings → Motion & layout) and the open command menu against baseline images, in light and dark, at 1280×962 and 390×844. Fonts render differently on each operating system, so the screenshots are taken inside the official Playwright Linux image, the same one CI uses.
 
 **Run it with one command.** Start Docker Desktop and wait until it says it is running, then in any terminal (PowerShell or Git Bash):
 
